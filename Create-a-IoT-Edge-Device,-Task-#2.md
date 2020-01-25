@@ -8,3 +8,5 @@ How to create an IoT Edge Device in Azure
 7. Click **Save**
 8. Once deployed, click on device to find keys and connection strings
 
+https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/2
+
