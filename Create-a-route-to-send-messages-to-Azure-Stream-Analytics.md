@@ -1,3 +1,5 @@
+[text](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/4)
+
 1- Login into NSC azure portal
 2- On the left-hand side, click the hamburger button and select resource groups.
 3- Click on the  jos-rg-feat-usw2-task4 resource group which is the Stream Analytics Job.
