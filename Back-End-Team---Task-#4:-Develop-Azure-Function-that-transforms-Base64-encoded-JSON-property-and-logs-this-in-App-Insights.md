@@ -2,11 +2,13 @@ Step 1:
    * Go to https://www.base64encode.org/ to create a base64 encoded message
 
 Step2:
-   * Go to https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=
 
-   * Copy encoded base64 from step #1 and paste to end of URL
+   * Copy encoded base64 from step #1 and paste to end of URL below
 
-     Example: https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=<encoded base64 message here>
+https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=
+
+
+     _Example:_ https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=<encoded base64 message here>
 
    * Output in web browser should show --> Output: decoded message
 
