@@ -11,7 +11,7 @@ Step2:
    * Output in web browser should show --> Output: decoded message
 
 Step3.
-   * sign in Azure portal > search and select **Function Apps**  > **ken-fun-feat-usw2-task5** > **Monitor ** (located on the left).
+   * sign in Azure portal > search and select **Function Apps**  > **ken-fun-feat-usw2-task5** > **Monitor** (located on the left).
 
 Step4.
    * To see the logs for a particular function invocation, select the **Date **column link for that invocation.
