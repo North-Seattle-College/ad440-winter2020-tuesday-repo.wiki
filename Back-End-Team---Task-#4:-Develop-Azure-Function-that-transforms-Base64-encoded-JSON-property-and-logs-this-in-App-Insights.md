@@ -1,0 +1,26 @@
+Step 1:
+   * Go to https://www.base64encode.org/ and create a base64 encoded message
+
+Step2:
+   * Go to https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=
+
+   * Append encoded base64 to end of URL
+     Example: https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=<encoded base64 message here>
+
+   * Output in web browser should show --> Output: '<decoded message>'
+
+Step3.
+   * sign in Azure portal > search and select Function Apps  > ken-fun-feat-usw2-task5 > Monitor (located on the left).
+
+Step4.
+   * To see the logs for a particular function invocation, select the Date column link for that invocation.
+
+Step5.
+   * Under "Invocation Details" select "Run in Applications Insights"
+
+Log should look something similar to this:
+
+	1/27/2020, 12:38:31.281 AM	Executing 'Functions.base64Decode' (Reason='This function was programmatically called via the host APIs.', Id=79110850-793b-479f-b353-d4c6bf06ab9f)	Information	
+	1/27/2020, 12:38:31.291 AM	Python HTTP trigger function processed a request.	Information	
+	1/27/2020, 12:38:31.294 AM	Base64 decode complete. Output: b'ken hsu north seattle college'	Information	
+	1/27/2020, 12:38:31.297 AM	Executed 'Functions.base64Decode' (Succeeded, Id=79110850-793b-479f-b353-d4c6bf06ab9f)	Information	
