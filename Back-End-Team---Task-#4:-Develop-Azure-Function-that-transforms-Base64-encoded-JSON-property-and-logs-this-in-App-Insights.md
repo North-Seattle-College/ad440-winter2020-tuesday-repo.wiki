@@ -1,5 +1,5 @@
 Step 1:
-   * Go to https://www.base64encode.org/ and create a base64 encoded message
+   * Go to https://www.base64encode.org/ to create a base64 encoded message
 
 Step2:
    * Go to https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=
