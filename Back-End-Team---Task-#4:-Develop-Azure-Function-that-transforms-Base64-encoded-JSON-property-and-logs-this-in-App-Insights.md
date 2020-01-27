@@ -5,18 +5,19 @@ Step2:
    * Go to https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=
 
    * Append encoded base64 from step #1 to end of URL
+
      Example: https://ken-fun-feat-usw2-task5.azurewebsites.net/api/base64decode?code=zDPBuJFjpO7FX7u1zPECPLa1x5IY5USgxi77/wwR44r1ioOzGgZueQ==?base64Decode=<encoded base64 message here>
 
    * Output in web browser should show --> Output: decoded message
 
 Step3.
-   * sign in Azure portal > search and select Function Apps  > ken-fun-feat-usw2-task5 > Monitor (located on the left).
+   * sign in Azure portal > search and select **Function Apps**  > **ken-fun-feat-usw2-task5** > **Monitor **(located on the left).
 
 Step4.
-   * To see the logs for a particular function invocation, select the Date column link for that invocation.
+   * To see the logs for a particular function invocation, select the **Date **column link for that invocation.
 
 Step5.
-   * Under "Invocation Details" select "Run in Applications Insights"
+   * Under "Invocation Details" click **Run in Applications Insights**
 
 Log should look something similar to this:
 
