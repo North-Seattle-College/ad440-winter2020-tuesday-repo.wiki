@@ -14,7 +14,7 @@ Step3.
    * sign in Azure portal > search and select **Function Apps**  > **ken-fun-feat-usw2-task5** > **Monitor** (located on the left).
 
 Step4.
-   * To see the logs for a particular function invocation, select the **Date **column link for that invocation.
+   * To see the logs for a particular function invocation, select the **Date** column link for that invocation.
 
 Step5.
    * Under "Invocation Details" click **Run in Applications Insights**
