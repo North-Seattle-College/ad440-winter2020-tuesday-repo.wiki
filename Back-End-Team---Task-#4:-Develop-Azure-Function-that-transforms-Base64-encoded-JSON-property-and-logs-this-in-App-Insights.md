@@ -1,4 +1,7 @@
+https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/5
+
 Prerequisite: IoT Hub resource
+
 
 Step 1: Create encoded base64
    * Go to https://www.base64encode.org/ to create a base64 encoded message
