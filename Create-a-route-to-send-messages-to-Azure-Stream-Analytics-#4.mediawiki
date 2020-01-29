@@ -16,6 +16,10 @@
 
 8- Make sure the endpoint is selected as Messaging.
 
+Link to test message routing Azure stream Analytics:
+
+https://portal.azure.com/#@toddysmlive.onmicrosoft.com/resource/subscriptions/9f4dcf43-aa06-457b-b975-f0216baef20d/resourceGroups/bet-rg-feat-usw2-task2/providers/Microsoft.Devices/IotHubs/bet-rg-feat-usw2-task2/Message%20routing
+
 
 To test if the route sends messages to Azure Stream Analytics, do the following:
 
