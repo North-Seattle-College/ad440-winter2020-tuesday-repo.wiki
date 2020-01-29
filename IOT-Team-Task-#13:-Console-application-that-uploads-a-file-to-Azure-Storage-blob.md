@@ -20,20 +20,6 @@
 `import os, uuid, sys
 from azure.storage.blob import BlockBlobService, BlobPermissions
 
-# ---------------------------------------------------------------------------------------------------------
-# Method that creates a test file in the 'Documents' folder.
-# This sample application creates a test file, uploads the test file to the Blob storage,
-# lists the blobs in the container
-# ---------------------------------------------------------------------------------------------------------
-# Documentation References:
-# Associated Article - https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python
-# What is a Storage Account - http://azure.microsoft.com/en-us/documentation/articles/storage-whatis-account/
-# Getting Started with Blobs-https://docs.microsoft.com/en-us/azure/storage/blobs/storage-python-how-to-use-blob-storage
-# Blob Service Concepts - http://msdn.microsoft.com/en-us/library/dd179376.aspx
-# Blob Service REST API - http://msdn.microsoft.com/en-us/library/dd135733.aspx
-# ----------------------------------------------------------------------------------------------------------
-
-
 def run_upload():
     try:
         connect_str = os.getenv(['CONNECTION_STRING'];AccountKey='ACCOUNT_KEY')
