@@ -1,5 +1,6 @@
 1. Create a folder for the file and the data - you can use these command lines
     - mkdir blob-filestorage
+    - add the python code below to this folder
     - cd blob-filestorage
     - mkdir data
 2. Make sure you have python installed 2.7, 3.5 or above
@@ -19,14 +20,29 @@
 
 `import os, uuid, sys
 from azure.storage.blob import BlockBlobService, BlobPermissions
+##To install Azure, go to Terminal and enter the following command: "sudo pip install azure"
+
+# ---------------------------------------------------------------------------------------------------------
+# Method that creates a test file in the 'Documents' folder.
+# This sample application creates a test file, uploads the test file to the Blob storage,
+# lists the blobs in the container, and downloads the file with a new name.
+# ---------------------------------------------------------------------------------------------------------
+# Documentation References:
+# Associated Article - https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python
+# What is a Storage Account - http://azure.microsoft.com/en-us/documentation/articles/storage-whatis-account/
+# Getting Started with Blobs-https://docs.microsoft.com/en-us/azure/storage/blobs/storage-python-how-to-use-blob-storage
+# Blob Service Concepts - http://msdn.microsoft.com/en-us/library/dd179376.aspx
+# Blob Service REST API - http://msdn.microsoft.com/en-us/library/dd135733.aspx
+# ----------------------------------------------------------------------------------------------------------
+
 
 def run_upload():
     try:
-        connect_str = os.getenv(['CONNECTION_STRING'];AccountKey='ACCOUNT_KEY')
+        connect_str = os.getenv('DefaultEndpointsProtocol=https;AccountName=kiastrfeatusw2task3;AccountKey=3unpNwpWrLeyP2iUrXTTZV+HF7ti+ehD8gdwdZrck3AwhgbQl180nKlI4dSZoR8+L9V+26PisvCCMhDL7/Pt9w==;EndpointSuffix=core.windows.net')
         # Create the BlockBlockService that is used to call the Blob service for the storage account
-        block_blob_service = BlockBlobService(account_name='ACCOUNT_NAME', account_key='ACCOUNT_KEY')
+        block_blob_service = BlockBlobService(account_name='kiastrfeatusw2task3', account_key='3unpNwpWrLeyP2iUrXTTZV+HF7ti+ehD8gdwdZrck3AwhgbQl180nKlI4dSZoR8+L9V+26PisvCCMhDL7/Pt9w==')
         #blob_service_client = BlobServiceClient.from_connection_string(connect_str)
-        container_name='CONTAINER_NAME'
+        container_name='kia-prod-usw2-storage'
 
         BlobPermissions(read=False, add=False, create=False, write=False, delete=False, _str=None)
 
@@ -59,4 +75,3 @@ def run_upload():
 if __name__ == '__main__':
     run_upload()
 `
-
