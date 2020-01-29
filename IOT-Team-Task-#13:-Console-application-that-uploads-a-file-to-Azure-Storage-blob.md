@@ -16,33 +16,18 @@
 5. Restart any running programs you have
 6. To check your azure installation, enter the command below. It will list your dependencies.
     - pip list
-7. Run the python code in the folder. You should see a file blob added to the container in the Azure Storage account (kia-prod-usw2-storage)
+7. Run the python code in the folder. You should see a file blob added to the container in the Azure Storage account
 
 `import os, uuid, sys
 from azure.storage.blob import BlockBlobService, BlobPermissions
-##To install Azure, go to Terminal and enter the following command: "sudo pip install azure"
-
-# ---------------------------------------------------------------------------------------------------------
-# Method that creates a test file in the 'Documents' folder.
-# This sample application creates a test file, uploads the test file to the Blob storage,
-# lists the blobs in the container, and downloads the file with a new name.
-# ---------------------------------------------------------------------------------------------------------
-# Documentation References:
-# Associated Article - https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python
-# What is a Storage Account - http://azure.microsoft.com/en-us/documentation/articles/storage-whatis-account/
-# Getting Started with Blobs-https://docs.microsoft.com/en-us/azure/storage/blobs/storage-python-how-to-use-blob-storage
-# Blob Service Concepts - http://msdn.microsoft.com/en-us/library/dd179376.aspx
-# Blob Service REST API - http://msdn.microsoft.com/en-us/library/dd135733.aspx
-# ----------------------------------------------------------------------------------------------------------
-
 
 def run_upload():
     try:
-        connect_str = os.getenv('DefaultEndpointsProtocol=https;AccountName=kiastrfeatusw2task3;AccountKey=3unpNwpWrLeyP2iUrXTTZV+HF7ti+ehD8gdwdZrck3AwhgbQl180nKlI4dSZoR8+L9V+26PisvCCMhDL7/Pt9w==;EndpointSuffix=core.windows.net')
+        connect_str = os.getenv('AZURE_CONNECTION_STRING')
         # Create the BlockBlockService that is used to call the Blob service for the storage account
-        block_blob_service = BlockBlobService(account_name='kiastrfeatusw2task3', account_key='3unpNwpWrLeyP2iUrXTTZV+HF7ti+ehD8gdwdZrck3AwhgbQl180nKlI4dSZoR8+L9V+26PisvCCMhDL7/Pt9w==')
+        block_blob_service = BlockBlobService(account_name='AZURE_ACCOUNT_NAME', account_key='AZURE_ACCOUNT_KEY')
         #blob_service_client = BlobServiceClient.from_connection_string(connect_str)
-        container_name='kia-prod-usw2-storage'
+        container_name='AZURE_CONTAINER_NAME'
 
         BlobPermissions(read=False, add=False, create=False, write=False, delete=False, _str=None)
 
@@ -60,7 +45,7 @@ def run_upload():
 
         #Upload the created file, use local_file_name for the blob name
         block_blob_service.create_blob_from_path(container_name, local_file_name, upload_file_path)
-      
+     
 
         # List the blobs in the container
         print("\nList blobs in the container")
