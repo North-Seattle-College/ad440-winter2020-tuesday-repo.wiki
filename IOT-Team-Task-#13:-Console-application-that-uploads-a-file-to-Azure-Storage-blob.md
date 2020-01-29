@@ -15,4 +15,4 @@
 5. Restart any running programs you have
 6. To check your azure installation, enter the command below. It will list your dependencies.
     - pip list
-7. Run the python code in the folder. You should see a file blob added to the container in the Azure Storage account.
+7. Run the python code in the folder. You should see a file blob added to the container in the Azure Storage account (kia-prod-usw2-storage)
