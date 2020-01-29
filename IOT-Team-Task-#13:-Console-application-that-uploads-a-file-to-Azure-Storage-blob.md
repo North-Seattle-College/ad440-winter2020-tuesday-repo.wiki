@@ -16,3 +16,61 @@
 6. To check your azure installation, enter the command below. It will list your dependencies.
     - pip list
 7. Run the python code in the folder. You should see a file blob added to the container in the Azure Storage account (kia-prod-usw2-storage)
+
+`import os, uuid, sys
+from azure.storage.blob import BlockBlobService, BlobPermissions
+
+# ---------------------------------------------------------------------------------------------------------
+# Method that creates a test file in the 'Documents' folder.
+# This sample application creates a test file, uploads the test file to the Blob storage,
+# lists the blobs in the container
+# ---------------------------------------------------------------------------------------------------------
+# Documentation References:
+# Associated Article - https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python
+# What is a Storage Account - http://azure.microsoft.com/en-us/documentation/articles/storage-whatis-account/
+# Getting Started with Blobs-https://docs.microsoft.com/en-us/azure/storage/blobs/storage-python-how-to-use-blob-storage
+# Blob Service Concepts - http://msdn.microsoft.com/en-us/library/dd179376.aspx
+# Blob Service REST API - http://msdn.microsoft.com/en-us/library/dd135733.aspx
+# ----------------------------------------------------------------------------------------------------------
+
+
+def run_upload():
+    try:
+        connect_str = os.getenv(['CONNECTION_STRING'];AccountKey='ACCOUNT_KEY')
+        # Create the BlockBlockService that is used to call the Blob service for the storage account
+        block_blob_service = BlockBlobService(account_name='ACCOUNT_NAME', account_key='ACCOUNT_KEY')
+        #blob_service_client = BlobServiceClient.from_connection_string(connect_str)
+        container_name='CONTAINER_NAME'
+
+        BlobPermissions(read=False, add=False, create=False, write=False, delete=False, _str=None)
+
+        # Create a file in local Documents directory to upload and download
+        local_path = "./data"
+        local_file_name = "test" + str(uuid.uuid4()) + ".txt"
+        upload_file_path = os.path.join(local_path, local_file_name)
+
+        # Write text to the file
+        file = open(upload_file_path, 'w')
+        file.write("test")
+        file.close()
+
+        print("\nUploading to Azure Storage as blob:\n\t" + local_file_name)
+
+        #Upload the created file, use local_file_name for the blob name
+        block_blob_service.create_blob_from_path(container_name, local_file_name, upload_file_path)
+      
+
+        # List the blobs in the container
+        print("\nList blobs in the container")
+        generator = block_blob_service.list_blobs(container_name)
+        for blob in generator:
+            print("\t Blob name: " + blob.name)
+
+    except Exception as e:
+        print(e)
+
+# Main method.
+if __name__ == '__main__':
+    run_upload()
+`
+
