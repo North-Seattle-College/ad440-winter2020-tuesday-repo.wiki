@@ -18,7 +18,7 @@
     - pip list
 7. Run the python code in the folder. You should see a file blob added to the container in the Azure Storage account
 
-`import os, uuid, sys
+import os, uuid, sys
 from azure.storage.blob import BlockBlobService, BlobPermissions
 
 def run_upload():
@@ -56,7 +56,5 @@ def run_upload():
     except Exception as e:
         print(e)
 
-# Main method.
 if __name__ == '__main__':
     run_upload()
-`
