@@ -16,6 +16,8 @@
 
 8- Make sure the endpoint is selected as Messaging.
 
+9- Click save and wait for the successful deployment message.
+
 Link to test message routing Azure stream Analytics:
 
 https://portal.azure.com/#@toddysmlive.onmicrosoft.com/resource/subscriptions/9f4dcf43-aa06-457b-b975-f0216baef20d/resourceGroups/bet-rg-feat-usw2-task2/providers/Microsoft.Devices/IotHubs/bet-rg-feat-usw2-task2/Message%20routing
@@ -32,5 +34,3 @@ To test if the route sends messages to Azure Stream Analytics, do the following:
 4- Last, click on Test route.
 
 it will take a little for the test to complete but is successful by telling you "The message match the query" 
-
-9- Click save and wait for the successful deployment message.
