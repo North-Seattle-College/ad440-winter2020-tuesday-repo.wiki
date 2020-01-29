@@ -16,4 +16,17 @@
 
 8- Make sure the endpoint is selected as Messaging.
 
+
+To test if the route sends messages to Azure Stream Analytics, do the following:
+
+1- Click on the bet-rg-feat-usw2-task2 go into the IoT Hub 
+
+2- On the left pane side, click on the Message Routing option under Messaging.
+
+3- Click on the jos-sa-feat-usw2-inputendpoint  and Test option.
+
+4- Last, click on Test route.
+
+it will take a little for the test to complete but is successful by telling you "The message match the query" 
+
 9- Click save and wait for the successful deployment message.
