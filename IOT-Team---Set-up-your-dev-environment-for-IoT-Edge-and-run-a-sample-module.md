@@ -1,4 +1,5 @@
 **## Prerequisites:**
+
 Install Docker on your PC - I had trouble with this because I do not have Windows Pro. I will be working on getting the Windows 10 Student that Peter has, because that works. So, if you also just have Windows 10 Home you will have to expect future errors.
 
 Install Visual Studio Code on your PC: https://code.visualstudio.com/
@@ -32,7 +33,7 @@ Back in the command palette( Remember to get there you will click 'View'), searc
 
     Provide a module name - Choose your module name or accept the default SampleModule.
 
-    Provide Docker image repository for the module - 	We will not be using a container registry like it asks for. Your 
+    Provide Docker image repository for the module - We will not be using a container registry like it asks for. Your 
     container image is prepopulated from the name you provided in the last step (after the slash). Replace localhost:5000 
     with the name of your choice. We will be using a local repository. Note: If you do not change the 'localhost:5000', it 
     will exclude an important file when creating the module that you will need later. So, make sure this is changed.
