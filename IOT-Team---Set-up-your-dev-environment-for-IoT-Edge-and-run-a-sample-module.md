@@ -1,6 +1,6 @@
 **## Prerequisites:**
 
-Install Docker on your PC - I had trouble with this because I do not have Windows Pro. I will be working on getting the Windows 10 Student that Peter has, because that works. So, if you also just have Windows 10 Home you will have to expect future errors.
+Install Docker on your PC. You will need Windows Pro or Windows Education in order to do this. If you just have Windows 10 Home you will have to expect future errors.
 
 Install Visual Studio Code on your PC: https://code.visualstudio.com/
 
@@ -38,11 +38,6 @@ Back in the command palette( Remember to get there you will click 'View'), searc
     with the name of your choice. We will be using a local repository. Note: If you do not change the 'localhost:5000', it 
     will exclude an important file when creating the module that you will need later. So, make sure this is changed.
 
-**## Provide Credentials to Storage:**
-Now that your Module has been create you need to make a few changes. 
-
-Open the .env file  - this will be directly below your modulesd folder in your Explorer.
-Add the username and password values that you copied from the storage container Kiara made. You should have access to these. Note: I need to double check that these are the right values to put here. 
 
 **## Select your target architecture**
 This determines how your container builds and runs. 
@@ -57,19 +52,38 @@ Youu do not need to follow the beginning steps as you have already done those. S
 You can also modify the module by writing your own custom python code if you wish.
 
 **## Build and Push**
-Full Disclosure: This is where I ran into trouble because I could not connect to docker. However, if you make it this far, the next steps should be...
+Full Disclosure: This is where you will run into trouble if you are not connected to docker. Before you move on that is something you will have to download. Also of note, there are some dependencies you will need that are not in the Microsoft documentation. 
 
+### If you have docker but are not signed in you will need to do that:
 Open the VS Code integrated terminal by selecting View > Terminal.
 
 Sign in to Docker by entering the following command in the terminal:
 docker login -u <ACR username> -p <ACR password> <ACR login server>
 
+### To install dependencies you will need to:
+pip install iotedgehubdev
+
+Also, IoT Edge Dev(this is a bit trickier):
+
+If you need a point of reference here is a link to it's Github: 
+https://github.com/Azure/iotedgedev
+
+Make sure your docker has a Shared Drive setup. To do that go to your Settings in your Docker Desktop.
+It does not mention this in the Github Documentation, but after doing this I had to restart Docker. This is also in your Docker Settings. After restarting, it did not come on. If this happens to you, you can go into you powershell as an Administrator and run:
+docker run hello-world
+
+After this I was able to install IOT Edge Dev:
+
+mkdir c:\temp\iotedge
+docker run -ti -v /var/run/docker.sock:/var/run/docker.sock -v c:/temp/iotedge:/home/iotedge microsoft/iotedgedev
+
+Now you are ready!
 In the VS Code explorer, right-click the deployment.template.json file and select Build and Push IoT Edge solution.
 
 **## Deploy Module to Device**
-If you make it this far, and wish to keep going ther is more documentation found here(It will be towords the bottom of the page and under Deploy Module to Device):
+If you make it this far, and wish to keep going there is more documentation found here(It will be towards the bottom of the page and under Deploy Module to Device):
 https://docs.microsoft.com/en-us/azure/iot-edge/tutorial-python-module
 
-However, it is worth noting that because I was not able to make it this far, it is not tested, and everything after logging into Docker is unknown. 
+ 
 
 
