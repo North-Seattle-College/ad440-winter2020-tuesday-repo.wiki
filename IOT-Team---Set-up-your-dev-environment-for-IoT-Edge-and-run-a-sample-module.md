@@ -54,13 +54,13 @@ You can also modify the module by writing your own custom python code if you wis
 **## Build and Push**
 Full Disclosure: This is where you will run into trouble if you are not connected to docker. Before you move on that is something you will have to download. Also of note, there are some dependencies you will need that are not in the Microsoft documentation. 
 
-### If you have docker but are not signed in you will need to do that:
+If you have docker but are not signed in you will need to do that:
 Open the VS Code integrated terminal by selecting View > Terminal.
 
 Sign in to Docker by entering the following command in the terminal:
 docker login -u <ACR username> -p <ACR password> <ACR login server>
 
-### To install dependencies you will need to:
+To install dependencies you will need to:
 pip install iotedgehubdev
 
 Also, IoT Edge Dev(this is a bit trickier):
