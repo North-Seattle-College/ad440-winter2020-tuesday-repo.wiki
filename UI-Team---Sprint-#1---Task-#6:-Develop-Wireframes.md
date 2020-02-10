@@ -5,3 +5,18 @@
 3. create wireframes
 4. check-in with team and agree on layout
 5. upload wireframes to their own folder in ui -> public -> wireframes
+
+LOGIN PAGE
+![login page](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/login-page.png)
+
+
+MACHINE LIST PAGE
+[https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/machine-list-page.png](machine list page)
+
+
+MACHINE LIST PAGE W/MODAL
+![machine list page w modal](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/machine-list-page-w-modal.png)
+
+
+MACHINE DETAILS PAGE
+![machine details page](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/machine-details-page.png)
