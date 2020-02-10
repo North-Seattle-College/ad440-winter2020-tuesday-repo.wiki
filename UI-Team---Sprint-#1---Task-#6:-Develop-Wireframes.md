@@ -7,7 +7,7 @@
 5. upload wireframes to their own folder in ui -> public -> wireframes
 
 LOGIN PAGE
-![login page](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/login-page.png)
+[login page](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/login-page.png)
 
 
 MACHINE LIST PAGE
