@@ -6,6 +6,8 @@
 4. check-in with team and agree on layout
 5. upload wireframes to their own folder in ui -> public -> wireframes
 
+Below are the current wireframes for project:
+
 LOGIN PAGE
 ![login page](https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/blob/develop/ui/public/wireframes/login-page.png)
 
