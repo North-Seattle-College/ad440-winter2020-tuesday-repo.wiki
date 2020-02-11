@@ -1,3 +1,16 @@
+Creating the Azure API with a function app:
+
+1- Open Visual Studio Code
+
+2- login into azure with VS Code
+
+3- Create a new function project locally.
+
+4- Creat the code logic to accept only PUT Http Request.
+
+5- Troubleshooting the function and debugging. 
+
+
 https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/62
 
 Test request using Postman
