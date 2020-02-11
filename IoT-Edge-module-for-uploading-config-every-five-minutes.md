@@ -1,4 +1,4 @@
-**### Setup a Python Module**
+### **Setup a Python Module**
 Go to your Command Prompt:
 Azure IoT Edge: New IoT Edge solution. Follow the prompts and provide the information it asks for. Make sure you choose Python for your development language.
 
