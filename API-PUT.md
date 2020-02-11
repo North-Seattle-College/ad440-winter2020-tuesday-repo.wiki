@@ -14,7 +14,7 @@ Creating the Azure API with a function app:
 https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/62
 
 Test request using Postman
-
+ 
 1: Paste URL into Postman
 https://jos-rg-fun-usw2-task62.azurewebsites.net/api/putRequest
 
@@ -31,3 +31,5 @@ Sign in Azure portal > search and select Function Apps > jos-rg-feat-usw2-task62
 Under "Invocation Details" click Run in Applications Insights
  Add a custom footer
  
+
+publish function app api to **jos-rg-fun-usw2-task62**
