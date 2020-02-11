@@ -13,7 +13,7 @@ At this point you should have a basic template for your python module. Next we n
 You will need this dependency: pip import iothub_client
 
 
-`import time
+import time
 import sys
 import iothub_client
 import os
@@ -57,7 +57,7 @@ if __name__ == '__main__':
     print ( "    Protocol %s" % PROTOCOL )
     print ( "    Connection string=%s" % CONNECTION_STRING )
 
-    iothub_file_upload_sample_run()`
+    iothub_file_upload_sample_run()
 
 
 
