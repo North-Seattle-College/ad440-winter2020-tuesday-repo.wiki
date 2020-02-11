@@ -3,6 +3,7 @@ https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/60
 Prerequisite: IoT Hub resource
 
 Testing POST request using Postman
+
 Step 1: 
 * paste URL into Postman
 
