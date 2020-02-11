@@ -77,5 +77,5 @@ iotedgehubdev start -d <path/to/deployment-manifest>
 After running this command you should be able to see your module in the Azure Account!
 
 
-
+*Getting the code into its usual box was giving me trouble this week, but when using markdown 'code' option it highlighted everything that is code so although it is broken up oddly in this page, if it is highlighted, it is part of the program. 
 
