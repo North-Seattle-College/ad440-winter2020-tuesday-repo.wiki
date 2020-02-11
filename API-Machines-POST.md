@@ -11,7 +11,7 @@ Step 2: Write test JSON file
    * Write test code in the body of JSON
 
 Step 3: Select request and send
-   * Select POST request and click Send (can take about 5 mins for log to update in Application Insight)
+   * Select **POST** request and click **Send** (can take about 5 mins for log to update in Application Insight)
 
 Step 4: Navigate to Function Apps
    * Sign in Azure portal > search and select **Function Apps** > **ken-fun-feat-usw2-task60** > **Monitor** (located on the left).
