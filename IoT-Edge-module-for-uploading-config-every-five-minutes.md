@@ -1,4 +1,4 @@
-### **Setup a Python Module**
+``### **Setup a Python Module**
 Go to your Command Prompt:
 Azure IoT Edge: New IoT Edge solution. Follow the prompts and provide the information it asks for. Make sure you choose Python for your development language.
 
@@ -13,51 +13,51 @@ At this point you should have a basic template for your python module. Next we n
 You will need this dependency: pip import iothub_client
 
 
-import time
-import sys
-import iothub_client
-import os
-from iothub_client import IoTHubClient, IoTHubClientError, IoTHubTransportProvider, IoTHubClientResult, IoTHubError
+`import time`
+`import sys`
+`import iothub_client`
+`import os`
+`from iothub_client import IoTHubClient, IoTHubClientError, IoTHubTransportProvider, IoTHubClientResult, IoTHubError`
 
-CONNECTION_STRING = "{deviceConnectionString}"
-PROTOCOL = IoTHubTransportProvider.HTTP
+`CONNECTION_STRING = "{deviceConnectionString}"`
+`PROTOCOL = IoTHubTransportProvider.HTTP`
 
-FILENAME = 'sample.txt'
+`FILENAME = 'sample.txt'`
 
-def blob_upload_conf_callback(result, user_context):
-    if str(result) == 'OK':
-        print ( "...file uploaded successfully." )
-    else:
-        print ( "...file upload callback returned: " + str(result) )
+`def blob_upload_conf_callback(result, user_context):`
+    `if str(result) == 'OK':`
+        `print ( "...file uploaded successfully." )`
+    `else:`
+        `print ( "...file upload callback returned: " + str(result) )`
 
-def iothub_file_upload_sample_run():
-    try:
-        print ( "IoT Hub file upload sample, press Ctrl-C to exit" )
+`def iothub_file_upload_sample_run():`
+    `try:`
+        `print ( "IoT Hub file upload sample, press Ctrl-C to exit" )`
 
-        client = IoTHubClient(CONNECTION_STRING, PROTOCOL)
+        `client = IoTHubClient(CONNECTION_STRING, PROTOCOL)`
 
-        client.upload_blob_async(FILENAME, FILENAME, os.path.getsize(FILENAME), blob_upload_conf_callback, 0)
+        `client.upload_blob_async(FILENAME, FILENAME, os.path.getsize(FILENAME), blob_upload_conf_callback, 0)`
 
-        print ( "" )
-        print ( "File upload initiated..." )
+        `print ( "" )`
+        `print ( "File upload initiated..." )`
 
-        while True:
-            time.sleep(30)
+        `while True:`
+            `time.sleep(30)`
 
-    except IoTHubError as iothub_error:
-        print ( "Unexpected error %s from IoTHub" % iothub_error )
-        return
-    except KeyboardInterrupt:
-        print ( "IoTHubClient sample stopped" )
-    except:
-        print ( "generic error" )
+    `except IoTHubError as iothub_error:`
+        `print ( "Unexpected error %s from IoTHub" % iothub_error )`
+        `return`
+    `except KeyboardInterrupt:`
+        `print ( "IoTHubClient sample stopped" )`
+    `except:`
+        `print ( "generic error" )`
 
-if __name__ == '__main__':
-    print ( "Simulating a file upload using the Azure IoT Hub Device SDK for Python" )
-    print ( "    Protocol %s" % PROTOCOL )
-    print ( "    Connection string=%s" % CONNECTION_STRING )
+`if __name__ == '__main__':`
+    `print ( "Simulating a file upload using the Azure IoT Hub Device SDK for Python" )`
+    `print ( "    Protocol %s" % PROTOCOL )`
+    `print ( "    Connection string=%s" % CONNECTION_STRING )`
 
-    iothub_file_upload_sample_run()
+    `iothub_file_upload_sample_run()`
 
 
 
