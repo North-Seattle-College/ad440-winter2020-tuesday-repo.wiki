@@ -2,7 +2,7 @@
 
 This is creating a sign-in button to log in an azure active directory, I used reactjs and Adal-angular library, to install adal-angular library use this.
 
--npm install adal-angular
+-npm install react-adal
 
 to run.
 
