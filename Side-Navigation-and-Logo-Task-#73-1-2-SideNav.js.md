@@ -14,7 +14,7 @@
 * **<span className="name">[PotO'Gold]</span>**
 
 6. In order to update button names please do in these sections:
-***<FlatButton**
+* **<FlatButton**
 **style={styles.tabLink}**
 **label="[Home]"**
 **labelStyle={styles.tabLabel}**
