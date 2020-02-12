@@ -8,7 +8,7 @@ a. **npm install reakit**
 b. **import [logo] from './[logo.png]';**
 
 4. Make sure that name of your file matches import function:
-a. **<img src={[logo]} className="[logo]" alt="[logo]"/>**
+a. "**<img src={[logo]} className="[logo]" alt="[logo]"/>**"
 
 5. In order to change the title on the side navigation please update title in this section:
 a. **<span className="name">[PotO'Gold]</span>**
