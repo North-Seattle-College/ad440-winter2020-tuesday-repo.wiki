@@ -11,7 +11,7 @@
 * "**<img src={ [logo] } className="[logo]" alt="[logo]"/>**"
 
 5. In order to change the title on the side navigation please update title in this section:
-* **<span className="name">[PotO'Gold]</span>**
+* "**<span className="name">[PotO'Gold]</span>**"
 
 6. In order to update button names please do in these sections:
 * **<FlatButton**
