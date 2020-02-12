@@ -8,7 +8,7 @@ Step 1: Paste URL into Postman
    * https://ken-fun-feat-usw2-task60.azurewebsites.net/api/postrequest?code=j6x7Br2k3VLjoFakea3fWXG35G6vZJnal/uFWmO7kbv2S141bbLczg==
 
 Step 2: Open Postman and start new tab
-   * In Postman click **+** tab to start a new tab
+   * In Postman click "**+**" tab to start a new tab
 
 Step 3: Write test JSON file in Postman
    * Write test code in the body of JSON
