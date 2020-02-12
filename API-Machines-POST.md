@@ -11,6 +11,9 @@ Step 2: Open Postman and start new tab
    * In Postman click "**+**" tab to start a new tab
 
 Step 3: Write test JSON file in Postman
+   * Click **Body** tab under URL field
+   * Select **raw** option located under "Body" tab
+   * In the orange drop down bar located to the right of "GraphQL" change **text** to **JSON**
    * Write test code in the body of JSON
 
 Step 4: Select request and send
