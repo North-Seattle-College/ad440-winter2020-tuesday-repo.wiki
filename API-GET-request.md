@@ -24,12 +24,16 @@ https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/61
 
 4. Make sure code, machine, and machineId are all checked
 
-5. Click **Send**
+5. In Body
+   enter an empty JSON file such as:
+   {}
 
-6. In Response area you will see a validation code and output
+6. Click **Send**
 
-7. Login to North Seattle College Microsoft Azure portal and click on san-zg-feat-usw2-task61
+7. In Response area you will see a validation code and output
 
-8. Click on san-zg-fun-usw2-task61
+8. Login to North Seattle College Microsoft Azure portal and click on san-zg-feat-usw2-task61
 
-9. Click on Monitor in left pane to see the logs
+9. Click on san-zg-fun-usw2-task61
+
+10. Click on Monitor in left pane to see the logs
