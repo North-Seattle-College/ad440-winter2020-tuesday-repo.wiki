@@ -5,7 +5,7 @@ https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/61
 2. Create a GET request with paramaters.
    req.params.get()
 
-3. Deploy to azure with: func azure functionapp publish <functionappname>
+3. Deploy to azure with: func azure functionapp publish < functionappname >
 
 4. Copy url address provided once deployment is finished
 
