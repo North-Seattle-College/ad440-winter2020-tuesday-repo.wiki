@@ -1,7 +1,7 @@
 # Create SQL Database Model
 Task: [Task #59: Create SQL Database Model]( https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/59)
 
-Prerequisites: Azure SQL Database, Azure SQL Server, Visual Studio 2019 
+Prerequisites: Azure SQL Database, Azure SQL Server, Visual Studio 2019, and permissions to `yoz-sql-feat-usw2-task2 (yoz-sql-server-task2/yoz-sql-feat-usw2-task2)` database and `yoz-sql-server-task2` server 
 
 Step 1: Connect server to Visual Studio 
 * Open Visual Studio
