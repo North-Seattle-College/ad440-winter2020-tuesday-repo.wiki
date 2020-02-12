@@ -5,17 +5,17 @@
 **./src/components**
 
 3. Use a proper name for the imported file:
-b. **import [logo] from './[logo.png]';**
+* **import [logo] from './[logo.png]';**
 
 4. Make sure that name of your file matches import function:
 * "**<img src={ [logo] } className="[logo]" alt="[logo]"/>**"
 
 5. In order to change the title on the side navigation please update title in this section:
-a. **<span className="name">[PotO'Gold]</span>**
+* **<span className="name">[PotO'Gold]</span>**
 
 6. In order to update button names please do in these sections:
-a.      **<FlatButton**
-        **style={styles.tabLink}**
-        **label="[Home]"**
-        **labelStyle={styles.tabLabel}**
-        **fullWidth/>**
+***<FlatButton**
+**style={styles.tabLink}**
+**label="[Home]"**
+**labelStyle={styles.tabLabel}**
+**fullWidth/>**
