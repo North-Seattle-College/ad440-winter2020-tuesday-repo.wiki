@@ -1,5 +1,5 @@
 1. In order for this component to work correctly, we need to install the reakit library.
-a. **npm install reakit**
+* A. **npm install reakit**
 
 2. In order to change the logo, please create a new image file (PNG type), and put it into the components folder
 **./src/components**
