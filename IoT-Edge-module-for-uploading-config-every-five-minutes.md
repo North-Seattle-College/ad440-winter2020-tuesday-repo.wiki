@@ -9,8 +9,11 @@ Next you will select your target platform:
 Open the command palette and search for Azure IoT Edge: Set Default Target Platform for Edge Solution.
 In the command palette, select the target architecture from the list of options. I chose the default amd64.
 
-At this point you should have a basic template for your python module. Next we need to update the code so it will perform the task we want. This is the code that I have found from python documentation that closest resembles what we need to do. Without a way of running it, I am not certain it will work. But for now, it is a jumping off point so we can go back and adjust the code later. 
-You will need this dependency: pip import iothub_client
+At this point you should have a basic template for your python module. Next we need to update the code so it will perform the task we want. This is the code that I have found from python documentation that closest resembles what we need to do. 
+One thing that needs to be changed is the time it runs - right now it is every 30 secods for testing - but we want it to be every 5 minutes eventually.
+
+Note: My issue with this code is a dependency that is not working although I have installed it. So, this code in not good - it also is not completely suited for what we need. This is something I will have to continuously work on to fix for our team although this sprint is over.
+dependency: iothub_client
 
 
 `import time`
@@ -22,7 +25,7 @@ You will need this dependency: pip import iothub_client
 `CONNECTION_STRING = "{deviceConnectionString}"`
 `PROTOCOL = IoTHubTransportProvider.HTTP`
 
-`FILENAME = 'sample.txt'`
+`FILENAME = 'configuration.txt'`
 
 `def blob_upload_conf_callback(result, user_context):`
     `if str(result) == 'OK':`
@@ -62,19 +65,21 @@ You will need this dependency: pip import iothub_client
 
 
 ### **Running Your Code**
-For running your code and connecting to Azure I keep running into errors. One thing I have learned is that you will need this dependency:  
+For running your code and connecting to Azure I keep running into errors. One thing I have learned is that you may need this dependency:  
 pip install iotedgehubdev  OR
 pip install --upgrade iotedgehubdev
 
-Next:
-iotedgehubdev setup -c "<edge-device-connection-string>"
-Where
-<edge-device-connection-string> = "HostName=bet-rg-feat-usw2-task2.azure-devices.net;DeviceId=san-edg-feat-usw2-task2;SharedAccessKey=Zui2YD413AcmSc7g+PFqDX2mpJcic64YpumUM69s0Oo="
+Next, in your terminal:
+docker login -u <ACR username> -p <ACR password> <ACR login server>
+For us this equates to:
+docker login -u iotEdgeRegistryS2 -p yVEpOSo9rkyGR=ETcWEhhD2HY2e9=INL iotedgeregistrys2.azurecr.io
 
-In order for this to work, I had to run this on another person's laptop because mine still will not get past an Environment Error. Here is the command that works on someone else's laptop. You will need to look up your specific path to your deployment.template.json(you can find it below your .gitignore in your file explorer):
-iotedgehubdev start -d <path/to/deployment-manifest>
+Last:
+In the VS Code explorer, right-click the deployment.template.json file and select Build and Push IoT Edge solution.
 
-After running this command you should be able to see your module in the Azure Account!
+You will now see that you successfully pushed in the Container Registry in the Azure Account.
+
+
 
 
 *Getting the code into its usual box was giving me trouble this week, but when using markdown 'code' option it highlighted everything that is code so although it is broken up oddly in this page, if it is highlighted, it is part of the program. 
