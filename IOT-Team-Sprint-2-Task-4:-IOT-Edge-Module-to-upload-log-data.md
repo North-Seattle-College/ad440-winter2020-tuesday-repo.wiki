@@ -126,11 +126,13 @@ To run the IOT Edge Dev Container:
 
 6. Copy and paste the modified deployment.template.json file into the deployment.debug.template.json and deployment.amd63.json files.
 
-7. Enter the command below to build the IoT Edge module images. This step will build user modules in deployment.template.json targeting amd64 platform.
+7. Update the .env file to match your container registry's usernmame, password, and server.
+
+8. Enter the command below to build the IoT Edge module images. This step will build user modules in deployment.template.json targeting amd64 platform.
 
         sudo iotedgedev build
 
-8. To run the simulator, enter the code below.
+9. To run the simulator, enter the code below.
 
         sudo iotedgedev start --setup --file config/deployment.amd64.json
 
