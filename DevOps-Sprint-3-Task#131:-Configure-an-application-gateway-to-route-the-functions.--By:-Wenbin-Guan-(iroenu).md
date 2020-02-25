@@ -19,6 +19,8 @@
 19. Click create new for the HTTP setting.
 20. Give a proper name for the Http setting, select HTTP for the Backend protocol, give a proper number for the Backend port, select Yes for Override with new host name, select Pick host name from backend target for the Host name override, select Yes for the Create custom probes. 
 21. Click Add button.
+22. Click Add multiple targets to create a path-based rule.
+23. For Path, type /put/*.For Path rule name, type put. For HTTP setting, select the http setting that you created. For Backend target, select put.Select Add to save the path rule and return to the Add a routing rule tab.Repeat to add another rule for post and get.
 22. Click Next:Tags button. Give a proper information for tags.  
 23. Click Next:Review+create button.
 24. Click Create button.
