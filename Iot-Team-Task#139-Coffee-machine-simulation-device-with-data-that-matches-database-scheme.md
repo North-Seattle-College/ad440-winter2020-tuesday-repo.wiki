@@ -11,7 +11,7 @@ Y
 
 Navigate to the folder that has the SimulatedDevice.py code in it Run on local command line
 
-python SimulatedDevice.py
+python SimulatedDeviceTask139.py
 The code should Begin in the command line.
 
 Check Azure and make sure you are seeing the results
