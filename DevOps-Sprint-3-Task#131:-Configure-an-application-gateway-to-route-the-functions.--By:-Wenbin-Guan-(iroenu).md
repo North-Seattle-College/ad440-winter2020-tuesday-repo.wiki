@@ -28,7 +28,7 @@
 26. Unzip the file, you will get the template.json and parameters.json. 
 This is configure an application gateway to route the functions. 
 
-Test
+# Test
 Run the power shell script, you can see the application gateway deployment.
 Login in the Azure portal.
 Go to the wenbin-rg-feat-usw2-task131 Resource group.
