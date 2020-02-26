@@ -5,7 +5,7 @@ The development environment we need for the processor is called Code Composer an
 http://www.ti.com/tool/download/CCSTUDIO
 
 The instructions are fairly strait-forward, however, it will feel a little different from other downloads. 
-1.Early on it will suggest restarting your computer for proceeding with the download. I decided to keep going and see if it worked. It didn't. I would also suggest restarting your computer before the download because it helped me. 
+1. Early on it will suggest restarting your computer for proceeding with the download. I decided to keep going and see if it worked. It didn't. I would also suggest restarting your computer before the download because it helped me. 
 2. Normally when we install software on our computers we tend to use default options, hoever, there will be a custom install option that you will want to use. This will allow you to select only the Sitara Processor that we instead of a bunch of others, and greatly limit how much gets installed on your computer. Remember our device is a Sitara Processor AM335x Starter Kit. It will be listed there as an option. 
 3. For me, the install froze, and never started up again. Only after I tried again did it go smoothly. This may or may not happen to you, but just know that when I tried it again it worked. 
 
