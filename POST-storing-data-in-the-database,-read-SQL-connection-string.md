@@ -20,6 +20,7 @@ Step 3: Write test JSON file in Postman
    * In the orange drop down bar located to the right of "GraphQL" change text to JSON
    * Write test code in the body of JSON following this format
    * * `{
+        "MachineID":40,
 	"Model":"___",
 	"ModelNum":"___",
 	"ModelPhoto": null,
