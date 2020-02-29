@@ -34,7 +34,7 @@ Step 3: Write test JSON file in Postman
 Step 4: Select request and send
    * Select POST request and click **Send**
 
-Step 5: Navigate to Function Apps
+Step 5: Navigate to SQL Server
    * Sign in Azure portal > search and select SQL databases > yoz-sql-feat-usw2-task2 (yoz-sql-server-task2/yoz-sql-feat-usw2-task2) > Query editor (preview) (located on the left) > Sign in to SQL server
 
 Step 6: Write test query
