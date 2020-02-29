@@ -24,6 +24,7 @@ In order for these components to work, we need to install the components below. 
     "@progress/kendo-react-layout": "3.11.0",
     "@progress/kendo-date-math": "1.5.1",
 
-
+**MachinesMain.js** 
+is the main component in this task. this compnent not only generates the main table for the machines.
 
 
