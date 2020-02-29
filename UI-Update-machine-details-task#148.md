@@ -7,8 +7,8 @@ This task consist of four components:
 
 In order for these components to work, we need to install the components below. The easiest way to do this is simply by adding them to the **package.json** file.
 
-**"@progress/kendo-react-grid": "3.11.0",**
-**"@progress/kendo-react-intl": "3.11.0",**
+    **"@progress/kendo-react-grid": "3.11.0",**
+    **"@progress/kendo-react-intl": "3.11.0",**
     **"@progress/kendo-react-dateinputs": "3.11.0",**
     **"@progress/kendo-react-animation": "3.11.0",**
     **"@progress/kendo-data-query": "1.5.2",**
