@@ -1,7 +1,7 @@
 ### GET /machines returns all machines info from the database, read SQL connection string
 Task: https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/155
 
-**Prerequisites**: Postman, HTTP URL, JSON
+**Prerequisites**: Postman and HTTP URL
 
 Step 1: Open **Postman**
 
