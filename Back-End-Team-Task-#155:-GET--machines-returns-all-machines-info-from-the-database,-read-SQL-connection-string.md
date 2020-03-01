@@ -9,29 +9,9 @@ Step 2: Go to **File** > **New** > **Request**
 
 Step 3: Change drop down to **GET**
 
-Step 4: Paste URL `http://localhost:7071/api/getMachine` in text box next to GET button
+Step 4: Make sure **Params** is selected
 
-Step 5: Click on **Body ** below
+Step 5: Paste URL `https://kiara-fun-feat-usw2-task155.azurewebsites.net/api/getMachine?code=14B1U2/gQPU6sRlIfwDt2iaVsaSCfTuccDvM1YgEDAbQrDzLQjWQyQ==` in text box next to GET button
 
-Step 6: Click on **raw** radio button 
-
-Step 7: Click **JSON** in the **Text** drop down
-
-Step 8: Paste JSON code in the body:
- 
-`{`
-
-`"machines": [`
-
-  `{"machineID" : 1, "machineName": "CoffeeCup", "vendorID" : "27"},`
-
-  `{"machineID" : 2, "machineName": "CoffeeCupExpress", "vendorID" : "27"},`
-
-  `{"machineID" : 3, "machineName": "CupOJoe", "vendorID" : "7"}`
-
-  `]`
-
-`}`
-
-Step 9: Click the green Send button and you will see the data from the machines JSON file: `[{'machineID': 1, 'machineName': 'CoffeeCup', 'vendorID': '27'}, {'machineID': 2, 'machineName': 'CoffeeCupExpress', 'vendorID': '27'}, {'machineID': 3, 'machineName': 'CupOJoe', 'vendorID': '7'}]`
+Step 6: Click the green Send button and you will see the data from the machines table: `[{"MachineID": 1, "Model": "Seattle Central", "ModelNum": "9465878", "ModelPhoto": null, "SerialNum": "sjhdhksdjfalsdfldkasddsf", "VendorID": 0, "LocationID": 1010}, {"MachineID": 34, "Model": "BMT123", "ModelNum": "90909090", "ModelPhoto": null, "SerialNum": "HT576SKTT98", "VendorID": 0, "LocationID": 1010}, {"MachineID": 35, "Model": "Toddys old model", "ModelNum": "1900", "ModelPhoto": null, "SerialNum": "57563873", "VendorID": 0, "LocationID": 1010}, {"MachineID": 36, "Model": "BMW", "ModelNum": "303938271711", "ModelPhoto": null, "SerialNum": "HTKDKE1234", "VendorID": 0, "LocationID": 1010}, {"MachineID": 37, "Model": "Toms Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 38, "Model": "TomsTest Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 39, "Model": "TomsTest Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 40, "Model": "TomsTest Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 41, "Model": "TomsTest Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 42, "Model": "KensTest3 Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 43, "Model": "22", "ModelNum": "22", "ModelPhoto": null, "SerialNum": "ee", "VendorID": 0, "LocationID": 1010}, {"MachineID": 44, "Model": "DupTest Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 45, "Model": "keyvault Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 46, "Model": "keyvault2 Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 47, "Model": "kenTest Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 48, "Model": "kenTest3 Model", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 49, "Model": "ConnString Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 50, "Model": "ConnString Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 51, "Model": "ConnString2 Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 52, "Model": "MachineID Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 53, "Model": "MachineID2 Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 54, "Model": "test999 Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}, {"MachineID": 55, "Model": "Sat TEST Test", "ModelNum": "w33", "ModelPhoto": null, "SerialNum": "a122", "VendorID": 0, "LocationID": 1010}]`
 
