@@ -15,6 +15,8 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-az
 3. Create a local functions project with the command -—> func init <project_name>
 4. Change into the directory you created with the command --> cd <project_name>
 5. Use this command to create a default python function --> func new --name deleteRequest --template "HttpTrigger"
-6. To run the function locally, run the command --> func start
-7. Next, deploy the function to Azure. Make sure your function has already been created in Azure. The CLI did not work for me. I used the VS Code to deploy the function to Azure. The instructions I used cane be found here --> https://docs.microsoft.com/en-us/azure/python/tutorial-vs-code-serverless-python-05
+6. Update the function to reflect an HTTP delete request and the function.json file to be a delete request. See the repo under backend/deleteRequest for more details.
+7. To run the function locally, run the command --> func start
+8. Next, deploy the function to Azure. Make sure your function has already been created in Azure. The CLI did not work for me. I used the VS Code to deploy the function to Azure. The instructions I used can be found here --> https://docs.microsoft.com/en-us/azure/python/tutorial-vs-code-serverless-python-05
+9. Once the function is deployed to your function in Azure, run the function in Azure to test if it is running.
 
