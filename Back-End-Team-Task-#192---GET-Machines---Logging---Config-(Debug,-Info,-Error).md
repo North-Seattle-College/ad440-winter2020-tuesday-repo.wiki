@@ -1,7 +1,7 @@
 # GET Machines + Logging + Config (Debug, Info and Error) #192
 Task: https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/192
 
-Requirements: Azure Subscription, Postman
+**Requirements:** Azure Subscription, Postman
 
 Step 1: Open **Postman** program
 
