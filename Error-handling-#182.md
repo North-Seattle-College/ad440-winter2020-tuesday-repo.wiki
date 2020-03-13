@@ -10,10 +10,12 @@ Error boundaries are React components that catch JavaScript errors anywhere in t
 A component becomes an error boundary if it defines the componentDidCatch(error, info) method. This lifecycle method was introduced in React 16 too.
 
 **# Using An Error Boundary**
+
 The error boundary is used like a normal component and is wrapped around the TodoList component. If there's ever an error in this component or its children components, the error boundary component displays a fallback UI.
 <ErrorBoundry><Component/></ErrorBoundry>
 
 **# Using componentDidCatch()**
+
 The componentDidCatch method works like the Javascript catch{} block, but for components. The componentDidCatch has two parameters, error and info.
 
 * **Error:**
