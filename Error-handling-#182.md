@@ -1,4 +1,5 @@
 **Error Handling**
+
 This feature uses 2 components:
 * **ErrorBoundary.js**
 * **ErrorReportingTool.js**
