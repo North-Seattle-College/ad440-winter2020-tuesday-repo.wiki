@@ -5,7 +5,7 @@ so, the only alternative option I had was to get data from  'get machine all'
 API{https://kiara-fun-feat-usw2-task155.azurewebsites.net/api/getMachine?code=14B1U2/gQPU6sRlIfwDt2iaVsaSCfTuccDvM1YgEDAbQrDzLQjWQyQ==
 }.
 
- I successfully read all the data and populated in the detail form.
+ I successfully read all the data and populated in the detail form. I think, the main point is to read machine detail in the detail form and I did.
 
-for error the handling, since we were using same API, we stick to use one error handling.
+for error the handling, since we were using the same API, we stick to use one error handling.
 
