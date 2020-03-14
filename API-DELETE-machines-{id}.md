@@ -18,5 +18,21 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-az
 6. Update the function to reflect an HTTP delete request and the function.json file to be a delete request. See the repo under backend/deleteRequest for more details.
 7. To run the function locally, run the command --> func start
 8. Next, deploy the function to Azure. Make sure your function has already been created in Azure. The CLI did not work for me. I used the VS Code to deploy the function to Azure. The instructions I used can be found here --> https://docs.microsoft.com/en-us/azure/python/tutorial-vs-code-serverless-python-05
-9. Once the function is deployed to your function in Azure, run the function in Azure to test if it is running.
+9. Once the function is deployed to your function in Azure, run the function in Azure to test if it is running (it can also be tested in Postman with the function URL below). Enter "DELETE" in the HTTP Method and the database sample below to the Request Body.
 
+       {
+           "MachineID":1,
+	   "Model": "kdjfkd;sa",
+	   "ModelNum":"5u5i392",
+	   "ModelPhoto": null,
+	   "SerialNum":"HKE1234",
+	   "VendorID":0,
+	   "LocationID":1010
+       }
+
+### Testing
+
+     Enter the function url below into Postman for testing:
+
+     https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest? 
+     code=uc2iDwGWM37ELuOmmsSNykK4Qz0Is3ebuuIKwJVPqApY11fujXwppg==
