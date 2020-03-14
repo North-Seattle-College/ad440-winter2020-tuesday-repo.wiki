@@ -10,8 +10,7 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring
 ### Testing
 * Function URL
 
-      https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest? 
-      code=pb5Wq8/9LrN8lKTQRy8WLc68njol832zKmlcrhux641pMw6jUJOszg==
+      https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest
 
 ### Steps
 1. Add the following configuration to the host.json file:
