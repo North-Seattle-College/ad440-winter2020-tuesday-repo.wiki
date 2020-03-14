@@ -1,26 +1,40 @@
 https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/191
 
+Prerequisites:
 
-Requirements: Azure Subscription, Postman
+Install Postman
 
-Step 1: Open Postman program
+IoT Hub resource
 
-Step 2: Go to File > New > Request
+-------------------------------------------
+Step 1: Open Postman and start new tab
 
-Step 3: Change drop down to POST
+   * In Postman click "+" tab to start a new tab
+   * Select POST in drop down menu to the left of parameter field
 
-Step 4: Make sure Params is selected
+Step 2: Paste URL into Postman
 
-Step 5: Paste the Azure Function App URL https://ken-fun-feat-usw2-task60.azurewebsites.net/api/postrequest?code=j6x7Br2k3VLjoFakea3fWXG35G6vZJnal/uFWmO7kbv2S141bbLczg== in text box next to GET button
+    * https://ken-fun-feat-usw2-task60.azurewebsites.net/api/postrequest?code=j6x7Br2k3VLjoFakea3fWXG35G6vZJnal/uFWmO7kbv2S141bbLczg==
 
-Step 6: Click Send button and you will see an http response
 
-Step 7: Log into your Azure portal
+Step 3: Write test JSON file in Postman
 
-Step 8: Click on Resource Groups and search for ken-fun-feat-usw2-task60
+   * Click Body tab under URL field
+   * Select raw option located under "Body" tab
+   * In the orange drop down bar located to the right of "GraphQL" change text to JSON
+   * Write test code in the body of JSON following this format
+   * * `{
+        "MachineID":_int_,
+	"Model":"_string_",
+	"ModelNum":"_string_",
+	"ModelPhoto": null,
+	"SerialNum":"_string_",
+	"VendorID":0,
+	"LocationID":1010
+       }`
 
-Step 9: Click on ken-fun-feat-usw2-task60 resource group
+Step 4: Select request and send
+   * Select POST request and click **Send**
 
-Step 10: On the left hand side click on Monitor
-
-Step 11: Click on the most recent test to see the Invocation Details and you will see the logging messages.
+Step 5: Navigate to Function app to check logs
+   * Sign in Azure portal > Resource Groups > ken-rg-feat-usw2-task60 > Function app resource (ken-fun-feat-usw2-task60) > Monitor
