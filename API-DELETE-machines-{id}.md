@@ -34,4 +34,4 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-az
 * Enter the function URL below into Postman for testing
      
           https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest? 
-          code=uc2iDwGWM37ELuOmmsSNykK4Qz0Is3ebuuIKwJVPqApY11fujXwppg==
+          code=pb5Wq8/9LrN8lKTQRy8WLc68njol832zKmlcrhux641pMw6jUJOszg==
