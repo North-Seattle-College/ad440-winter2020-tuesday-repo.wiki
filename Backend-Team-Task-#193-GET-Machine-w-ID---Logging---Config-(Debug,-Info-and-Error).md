@@ -1,3 +1,6 @@
+
+https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/193
+
 1: Open Postman program
 
 2: Make sure drop down is set to GET
