@@ -32,7 +32,7 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-az
 
 ### Testing
 
-     -- **Enter the function URL below into Postman for testing**
+     -- Enter the function URL below into Postman for testing
 
      https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest? 
      code=uc2iDwGWM37ELuOmmsSNykK4Qz0Is3ebuuIKwJVPqApY11fujXwppg==
