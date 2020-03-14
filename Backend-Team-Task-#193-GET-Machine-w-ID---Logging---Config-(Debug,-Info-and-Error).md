@@ -15,9 +15,9 @@ https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/19
 
 7: Log into your Azure portal
 
-8: Click on Resource Groups and search for san-rg-fun-usw2-task156
+8: Click on Resource Groups and search for san-rg-feat-usw2-task156
 
-9: Click on Kiara-rg-fun-usw2-task155 resource group
+9: Click on san-rg-fun-usw2-task156 resource group
 
 10: On the left hand side click on Monitor
 
