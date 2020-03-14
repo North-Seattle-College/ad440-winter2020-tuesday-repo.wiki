@@ -20,15 +20,15 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-az
 8. Next, deploy the function to Azure. Make sure your function has already been created in Azure. The CLI did not work for me. I used the VS Code to deploy the function to Azure. The instructions I used can be found here --> https://docs.microsoft.com/en-us/azure/python/tutorial-vs-code-serverless-python-05
 9. Once the function is deployed to your function in Azure, run the function in Azure to test if it is running (it can also be tested in Postman with the function URL below). Enter "DELETE" in the HTTP Method and the database sample below to the Request Body.
 
-       {
-           "MachineID":1,
-	   "Model": "kdjfkd;sa",
-	   "ModelNum":"5u5i392",
-	   "ModelPhoto": null,
-	   "SerialNum":"HKE1234",
-	   "VendorID":0,
-	   "LocationID":1010
-       }
+          {
+              "MachineID":1,
+	      "Model": "kdjfkd;sa",
+	      "ModelNum":"5u5i392",
+	      "ModelPhoto": null,
+	      "SerialNum":"HKE1234",
+	      "VendorID":0,
+	      "LocationID":1010
+          }
 
 ### Testing
 
