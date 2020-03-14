@@ -11,6 +11,9 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring
 * Function URL
 
       https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest
+* Sample body
+      
+      {"MachineID": 1}
 
 ### Steps
 1. Add the following configuration to the host.json file:
