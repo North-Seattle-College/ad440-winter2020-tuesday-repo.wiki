@@ -17,6 +17,8 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring
           "MachineID": 1
      }
 
+* Checking added logging in Application Invocation
+
 ### Steps
 1. Add the following configuration to the host.json file:
 
