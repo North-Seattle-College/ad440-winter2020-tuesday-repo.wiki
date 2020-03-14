@@ -13,9 +13,9 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring
       https://maria-fun-usw2-task141.azurewebsites.net/api/deleteRequest
 * Sample body
       
-     {
-          "MachineID": 1
-     }
+        {
+           "MachineID": 1
+        }
 
 * Checking added logging in Application Invocation
 
