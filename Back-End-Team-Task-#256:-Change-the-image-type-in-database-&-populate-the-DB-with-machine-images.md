@@ -1,8 +1,6 @@
 # Back End Team Task #256: Change the image type in database & populate the DB with machine images 
 Task: https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/issues/256
 
-Requirements: Azure Subscription, Azure Server, Azure Database, access to Azure Server and Database
-
 There was an issue trying to change the ModelPhoto datatype from image to varchar so I had to delete the column completely and add it back to the table. From there I added the images to the column. 
 
 Queries to drop and add ModelPhoto column:
@@ -16,6 +14,8 @@ Query to add URL images to ModelPhoto column:
 `update [dbo].[Machines]`
 `set ModelPhoto = '(URL goes here)'`
 `where MachineID = (machineID number goes here)`
+
+Requirements: Azure Subscription, Azure Server, Azure Database, access to Azure Server and Database
 
 Step 1: Login into Azure portal 
 
