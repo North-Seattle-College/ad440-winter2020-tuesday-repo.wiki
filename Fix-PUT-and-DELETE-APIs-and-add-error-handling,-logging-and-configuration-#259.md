@@ -10,13 +10,13 @@
      https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/wiki/API-DELETE-machines-%7Bid%7D
 
 ## Testing
-* Function URL
+* ### Function URL
 
      https://maria-fun-usw2-task141.azurewebsites.net/api/machines/{MachineID}
 
-* Sample Test
+* ### Sample Test
 
-     Enter a Machine ID at the end of the URL in place of {MachineID}, in order to delete the machine.
+     In order to delete a machine, enter a Machine ID at the end of the URL in place of {MachineID}. This can be done in Postman or within the function in Azure.
 
 
 
