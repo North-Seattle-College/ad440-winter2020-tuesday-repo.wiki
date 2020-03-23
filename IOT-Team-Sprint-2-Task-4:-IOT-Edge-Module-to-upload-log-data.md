@@ -5,7 +5,8 @@ Install Python (2.7/3.5/3.6/3.7/3.8) and Pip
 
 Install iotedgehubdev by running below command in your terminal
 
-pip install --upgrade iotedgehubdev
+     pip install --upgrade iotedgehubdev
+
 Note: Please install iotedgehubdev to root on Linux/macOS (Don't use '--user' option in the 'pip install' command).
 
 ### Steps
