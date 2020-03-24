@@ -1,9 +1,9 @@
-### Microsoft Documentation
+### Resources
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-python
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-host-json
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger?tabs=python
-
+     https://github.com/mkleehammer/pyodbc/wiki/Exceptions
 
 ## DELETE API
 
