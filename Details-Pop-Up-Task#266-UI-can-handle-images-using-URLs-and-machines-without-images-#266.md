@@ -8,7 +8,8 @@ The main goal of this task, was to make sure, that the Pop-can handle images tha
 If an image is present, its hyperlink is being passed from the JSON file into Details Pop-up, and the image is being rendered there. In case of the absence of the given hyperlink, the Pop-up will generate a substitute image.
 The hyperlink is being rendered in the details Pop-up window.
 
-The problem with this task is associated with the way how the information about the absent images is being stored. In many cases instead of being **null**, it was stored differently, here are some of the examples:
+The problem with this task is associated with the way how the information about the absent images is being stored. In many cases instead of being **null**, it was stored differently.
+Here are some of the examples:
 * null
 * "null"
 * ""
@@ -27,4 +28,3 @@ To verify if the field has a hyperlink, I created a conditional statement.
           this.state.productInDetails.ModelPhoto.includes("http")===false
           ? <img style={{width:400}} alt = "" src="Subsitute image link"/>
           : <img style={{width:400}} alt = "" src={this.state.productInDetails.ModelPhoto} />}
-
