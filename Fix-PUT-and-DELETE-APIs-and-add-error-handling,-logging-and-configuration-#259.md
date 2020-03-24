@@ -5,7 +5,7 @@
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger?tabs=python
 
 ## Prerequisites
-* For the initial setup of Delete machine, follow the wiki below.
+* For the initial setup of Delete machine api, follow the wiki below.
 
      https://github.com/North-Seattle-College/ad440-winter2020-tuesday-repo/wiki/API-DELETE-machines-%7Bid%7D
 
