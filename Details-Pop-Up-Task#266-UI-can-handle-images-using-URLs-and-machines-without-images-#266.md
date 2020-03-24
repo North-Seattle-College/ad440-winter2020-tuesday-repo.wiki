@@ -14,11 +14,11 @@ The problem with this task is associated with the way how the information about 
 * ""
 * " "
 
-In order to verify that the field actually has a hyperlink, I decided to use the  **includes()** function, which verifies, if the field has a hyperlink.
+To verify that the field has a hyperlink, I decided to use the  **includes()** function, which verifies, if the field has a hyperlink.
 
 # Conditional statement
 
-In order to verify if the field has a hyperlink, I created a conditional statement.
+To verify if the field has a hyperlink, I created a conditional statement.
          
           {this.state.productInDetails.ModelPhoto===" " || 
           this.state.productInDetails.ModelPhoto===null ||
@@ -27,5 +27,4 @@ In order to verify if the field has a hyperlink, I created a conditional stateme
           this.state.productInDetails.ModelPhoto.includes("http")===false
           ? <img style={{width:400}} alt = "" src="Subsitute image link"/>
           : <img style={{width:400}} alt = "" src={this.state.productInDetails.ModelPhoto} />}
-
 
