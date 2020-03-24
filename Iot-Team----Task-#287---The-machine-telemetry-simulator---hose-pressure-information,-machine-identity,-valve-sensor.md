@@ -14,7 +14,8 @@
 ### Have Python Code Ready
 
 I recommend using the file name - SimulatedDevice.py - but you can name it whatever you want. Just make note of it, and use that filename for the remainder of the instructions.
-Here is an example of the python code will need to run. Be sure to include your own unique CONNECTION_STRING in the labeled variable. Note: If you look at the Microsoft documentation it uses integers instead of strings in the message it sends to the Iot-Hub, so there are some changes that need to be made. This example uses strings.
+Here is an example of the python code will need to run. Be sure to include your own unique CONNECTION_STRING in the labeled variable. 
+Note: If you look at the Microsoft documentation it uses integers instead of strings in the message it sends to the Iot-Hub, so there are some changes that need to be made. This example uses strings.
 
 `# Copyright (c) Microsoft. All rights reserved.`
 `# Licensed under the MIT license. See LICENSE file in the project root for full license information.`
@@ -96,6 +97,9 @@ You will now be able to see the message that was sent to your Hub, that you saw 
 
 
 The error I received when sending a message to the Iot-Hub was about my MQTT endpoint. In the Microsoft documentation it does include that this port(8883) must be open. Although I made a rule in my firewall for this port, and it did not have any effect, I am confident that this is where my issue is. Despite this, when run on another network besides my home's network, it works just fine. If anyone else has this issue, I suggest taking a look at port 8883, as well as checking your proxy settings. 
+
+Here is the link to the documentation for device telemetry that walks you through all of these steps, as well as briefly mentions this port:
+https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-python
 
 Error:
 
