@@ -83,7 +83,7 @@ Note: If you look at the Microsoft documentation it uses integers instead of str
 
 3. Run: python SimulatedDevice.py
 
-You should see the message being sent to the Hub in your command prompt. I was able to see the message sent, but then a few seconds later received an error regarding the connection to the Hub. I will post that error at the bottom of these instructions.
+You should see the message being sent to the Hub in your command prompt. I was able to see the message sent, but then a few seconds later received an error regarding the connection to the Hub. I will post that error at the bottom of these instructions*.
 
 
 ### Read Telemetry From the Iot-Hub
@@ -96,7 +96,9 @@ Note: If you changed the name of your python device this is one of those places 
 You will now be able to see the message that was sent to your Hub, that you saw originally in your command prompt. And you are done!
 
 
-The error I received when sending a message to the Iot-Hub was about my MQTT endpoint. In the Microsoft documentation it does include that this port(8883) must be open. Although I made a rule in my firewall for this port, and it did not have any effect, I am confident that this is where my issue is. Despite this, when run on another network besides my home's network, it works just fine. If anyone else has this issue, I suggest taking a look at port 8883, as well as checking your proxy settings. 
+
+
+*The error I received when sending a message to the Iot-Hub was about my MQTT endpoint. In the Microsoft documentation it does include that this port(8883) must be open. Although I made a rule in my firewall for this port, and it did not have any effect, I am confident that this is where my issue is. Despite this, when run on another network besides my home's network, it works just fine. If anyone else has this issue, I suggest taking a look at port 8883, as well as checking your proxy settings. 
 
 Here is the link to the documentation for device telemetry that walks you through all of these steps, as well as briefly mentions this port:
 https://docs.microsoft.com/en-us/azure/iot-hub/quickstart-send-telemetry-python
