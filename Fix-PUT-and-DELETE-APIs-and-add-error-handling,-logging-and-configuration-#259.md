@@ -4,6 +4,7 @@
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring
      https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-http-webhook-trigger?tabs=python
      https://github.com/mkleehammer/pyodbc/wiki/Exceptions
+     https://www.python.org/dev/peps/pep-0249/#exceptions
 
 ## DELETE API
 
