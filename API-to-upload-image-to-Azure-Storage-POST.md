@@ -16,8 +16,7 @@ step 5; MAKE SURE THE JSON BODY IS CORRECT WHEN SENDING THE POST REQUEST
    "image":"Encoded image data here......" 
 }
 
-Step 6: Paste the Azure Function App URL
-https://jos-rg-fun-usw2-task257.azurewebsites.net/api/v1/images
+Step 6: Paste the Azure Function App URL https://jos-rg-fun-usw2-task257.azurewebsites.net/api/v1/images
 in the text box.
 
 Step 7: Click the green Send button and you will see a successful response.
