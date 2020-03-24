@@ -12,7 +12,7 @@
 ## Testing
 * ### Function URL
 
-     https://maria-fun-usw2-task141.azurewebsites.net/api/machines/{MachineID}
+     https://maria-fun-usw2-task141.azurewebsites.net/v1/api/machines/{MachineID}
 
 * ### Sample Test
 
