@@ -17,7 +17,7 @@ Step 1: Open Postman and start new tab
 
 Step 2: Paste URL into Postman
 
-    * https://ken-fun-feat-usw2-task60.azurewebsites.net/api/postrequest?code=j6x7Br2k3VLjoFakea3fWXG35G6vZJnal/uFWmO7kbv2S141bbLczg==
+    * https://ken-fun-feat-usw2-task60.azurewebsites.net/api/v1/machines
 
 
 Step 3: Write test JSON file in Postman
@@ -54,7 +54,7 @@ Step 3: Change drop down to **GET**
 
 Step 4: Make sure **Params** is selected
 
-Step 5: Paste the Azure Function App URL `https://kiara-fun-feat-usw2-task155.azurewebsites.net/api/getMachine?code=14B1U2/gQPU6sRlIfwDt2iaVsaSCfTuccDvM1YgEDAbQrDzLQjWQyQ==` in text box next to **GET** button
+Step 5: Paste the Azure Function App URL `https://kiara-fun-feat-usw2-task155.azurewebsites.net/api/v1/machines in text box next to **GET** button
 
 Step 6: Click the green **Send** button and you will see the data from the machines table in JSON format.
 
@@ -79,7 +79,7 @@ _GET MACHINE ID TEST:_
 
 3: Make sure Params is selected
 
-4: Paste the Azure Function App URL https://san-fun-usw2-task156.azurewebsites.net/api/machines/{MachineID}?code=0QZ7re1VjAXWcYWew1lSfKQWIqEHoE4nVMjoQNyXiajBryooiiz3ZQ== in text box next to GET button
+4: Paste the Azure Function App URL https://san-fun-usw2-task156.azurewebsites.net/api/v1/machines/{MachineID} in text box next to GET button
 
 5: Where {MachineID} is, enter a machine id number
 
