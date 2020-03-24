@@ -12,7 +12,7 @@ step 4: you need to encode an image base 64, https://base64.guru/converter/encod
 
 step 5; MAKE SURE THE JSON BODY IS CORRECT WHEN SENDING THE POST REQUEST
 {
-   "name":"Bravilor Sego "
+   "name":"Bravilor Sego ",
    "image":"Encoded image data here......" 
 }
 
