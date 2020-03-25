@@ -22,3 +22,29 @@
 
 **Create a service app to automate deployments**
 1. Add service app
+2. Update authorization for service app for "github"
+3. Add permission on GitHub site
+4. Create a push with travis.ci
+5. Navigate to website
+
+**Instructions on how to deploy static site**
+
+Open the containing folder for the UI teams project:
+	- ad440-winter2020-tuesday-repo\ui
+
+install and start node to check if the website works:
+	- npm install
+	- npm start
+
+create an updated build for the project:
+	- npm run build
+
+open visual studio code: (install storage app for vsc)
+	- right click: ui/build folder
+	- left click: deploy static website
+	- wait until deployed
+	
+navigate to:
+	- https://www.1edusite.com
+
+08c1c649-bfdd-439e-8e5b-5ff31c72ce4e
