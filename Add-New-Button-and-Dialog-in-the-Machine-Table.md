@@ -1,4 +1,4 @@
-Clicking on Add New Button in Machine table opens MachinesEditForm.
+Clicking on Add New Button in Machine table opens MachinesSaveNewForm.
 In this form, the information is gathered in the form and the state element productInEdit is set to a new JSON dataItem variable. 
 
  `const dataItem = this.state.productInEdit;`
